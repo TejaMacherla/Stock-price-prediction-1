@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+
+models/
+data/
+processed/
+
+.env
+.vscode/
+.idea/
